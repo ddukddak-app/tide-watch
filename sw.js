@@ -1,8 +1,12 @@
-const CACHE = "tide-watch-v2";
+const CACHE = "tide-watch-v3";
 const ASSETS = ["./", "./index.html", "./tides-2027.json", "./manifest.json", "./icon.png"];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  e.waitUntil(
+    caches.open(CACHE)
+      .then((c) => c.addAll(ASSETS.map((u) => new Request(u, { cache: "reload" }))))
+      .then(() => self.skipWaiting())
+  );
 });
 
 self.addEventListener("activate", (e) => {
