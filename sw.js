@@ -1,4 +1,4 @@
-const CACHE = "tide-watch-v3";
+const CACHE = "tide-watch-v4";
 const ASSETS = ["./", "./index.html", "./tides-2027.json", "./manifest.json", "./icon.png"];
 
 self.addEventListener("install", (e) => {
