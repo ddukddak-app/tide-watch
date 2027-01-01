@@ -1,0 +1,17 @@
+{
+  "name": "바다 물때 · 금어기",
+  "short_name": "바다 물때",
+  "description": "완도·목포·보령·여수 2027 바다 물때표와 금어기·금지체장",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101114",
+  "theme_color": "#0F3D5E",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
